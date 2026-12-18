@@ -172,7 +172,7 @@ To re-brand the app, change the color constants in `app_colors.dart`.
 ### Run the app
 
 ```bash
-git clone <your-repo-url>
+git clone <[your-repo-url](https://github.com/Ki-eng/registration_screen)>
 cd registration_screen
 flutter pub get
 flutter run
