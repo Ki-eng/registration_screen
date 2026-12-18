@@ -20,8 +20,6 @@ A Flutter app with **Registration** and **Login** screens, built around a reusab
     - [Where logic lives](#where-logic-lives)
     - [Reusable widgets](#reusable-widgets)
   - [Theming](#theming)
-  - [Getting started](#getting-started)
-    - [Prerequisites](#prerequisites)
     - [Run the app](#run-the-app)
 
 ## Features
@@ -161,13 +159,6 @@ It styles:
 - **Snackbars:** floating
 
 To re-brand the app, change the color constants in `app_colors.dart`.
-
-## Getting started
-
-### Prerequisites
-
-- Flutter SDK compatible with the Dart SDK constraint in `pubspec.yaml` (`^3.13.7`)
-- An Android emulator, iOS simulator, desktop target or a physical device
 
 ### Run the app
 
