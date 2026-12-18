@@ -20,6 +20,8 @@ A Flutter app with **Registration** and **Login** screens, built around a reusab
     - [Where logic lives](#where-logic-lives)
     - [Reusable widgets](#reusable-widgets)
   - [Theming](#theming)
+  - [Getting started](#getting-started)
+    - [Prerequisites](#prerequisites)
     - [Run the app](#run-the-app)
 
 ## Features
@@ -160,10 +162,17 @@ It styles:
 
 To re-brand the app, change the color constants in `app_colors.dart`.
 
+## Getting started
+
+### Prerequisites
+
+- Flutter SDK compatible with the Dart SDK constraint in `pubspec.yaml` (`^3.13.7`)
+- An Android emulator, iOS simulator, desktop target or a physical device
+
 ### Run the app
 
 ```bash
-git clone <[your-repo-url](https://github.com/Ki-eng/registration_screen)>
+git clone <https://github.com/Ki-eng/registration_screen>
 cd registration_screen
 flutter pub get
 flutter run
